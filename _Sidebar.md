@@ -1,4 +1,4 @@
-# [HOME](Home)
+# [Home](Home)
 # References
 
 ## [THREE](THREE)
