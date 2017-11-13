@@ -1,1 +1,0 @@
-Welcome to the ThreeLib Wiki. Check out the sidebar for the API Reference.
